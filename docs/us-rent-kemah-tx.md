@@ -1,0 +1,14 @@
+# Kemah Apartments for Rent: 62 Available
+
+> 62 rentals in Kemah, TX, from $1,049. Median rent $1,850/month. Photos, beds, size and price, updated daily.
+
+## Data summary
+
+1. How much does it cost by number of bedrooms in Kemah, TX? 1 bedroom: $1,356/mo (17); 2 bedrooms: $1,780/mo (20); 3 bedrooms: $2,400/mo (22).
+2. 62 rentals in Kemah, TX, from $1,049. Median rent $1,850/month. Photos, beds, size and price, updated daily.
+3. How much does it cost to rent in Kemah, TX? There are 62 apartments in Kemah, TX for rent today, houses included. The median rent is $1,850 per month; 8 in 10 are between $1,157 and $2,750. Per sq ft: $1.50.
+4. How many rentals are there in Kemah, TX? 62 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/kemah-tx](https://www.aptologia.com/us/rent/kemah-tx)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
